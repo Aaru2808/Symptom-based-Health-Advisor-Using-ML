@@ -1,4 +1,4 @@
-# 🩺 MediCure AI: Smart Symptom-Based Health Advisor
+# 🩺 MediSense AI: Smart Symptom-Based Health Advisor
 
 MediCure AI is a **full-stack healthcare assistant** that predicts diseases based on user symptoms and provides **personalized home remedies**.  
 It leverages **Machine Learning** for accurate predictions and comes with a **modern web interface** for seamless interaction.
@@ -52,7 +52,7 @@ python app.py
 
 ### 5. Open in your browser
 
-Go to 👉 [http://127.0.0.1:5000](http://127.0.0.1:5000) to access MediCure-AI.
+Go to 👉 [http://127.0.0.1:5000](http://127.0.0.1:5000) to access MediSense-AI.
 
 ---
 
