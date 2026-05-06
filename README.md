@@ -1,6 +1,6 @@
 # 🩺 MediSense AI: Smart Symptom-Based Health Advisor
 
-MediCure AI is a **full-stack healthcare assistant** that predicts diseases based on user symptoms and provides **personalized home remedies**.  
+MediSense AI is a **full-stack healthcare assistant** that predicts diseases based on user symptoms and provides **personalized home remedies**.  
 It leverages **Machine Learning** for accurate predictions and comes with a **modern web interface** for seamless interaction.
 
 ---
